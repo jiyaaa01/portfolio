@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Jiya Chauhan – Frontend Developer</title>
+  <title>Jiya Chauhan – MERN Developer</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.development.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.development.js"></script>
@@ -332,6 +332,15 @@
   <script type="text/babel">
     const projects = [
       {
+        emoji: "💸",
+        type: "Full Stack",
+        status: "Completed",
+        title: "Spendwise",
+        desc: "Engineered a full-stack expense management platform. Features RESTful APIs, JWT authentication, and a responsive React UI. Deployed on Render with MongoDB Atlas.",
+        stack: ["MongoDB", "Express", "React", "Node.js"],
+        link: "https://spendwise-cbv4.onrender.com/"
+      },
+      {
         emoji: "🌱",
         type: "IoT / Hardware",
         status: "Learning",
@@ -440,10 +449,10 @@
             <div className="hero-left">
               <div className="hero-tag fade-up">✦ Open to Opportunities</div>
               <h1 className="hero-title fade-up delay-1">
-                Hi, I'm <em>Jiya</em><br/>Frontend Developer
+                Hi, I'm <em>Jiya</em><br/>MERN Developer
               </h1>
               <p className="hero-sub fade-up delay-2">
-                B.Tech CSE (IoT) student & React Developer with a passion for building
+                B.Tech CSE (IoT) student & Fullstack Developer with a passion for building
                 beautiful, performant web apps and exploring the intersection of software
                 and hardware.
               </p>
@@ -480,7 +489,7 @@
                 <div className="divider"></div>
                 <p>
                   I'm Jiya Chauhan, a B.Tech Computer Science & Engineering (IoT) student at
-                  GSFC University, Vadodara. I have a strong foundation in frontend development
+                  GSFC University, Vadodara. I have a strong foundation in fullstack development
                   with hands-on experience in React, along with skills spanning backend, databases,
                   hardware, and IoT.
                 </p>
@@ -565,7 +574,14 @@
                           {p.status === 'In Progress' ? '🔨 In Progress' : p.status === 'Learning' ? '📚 Learning' : '✅ Completed'}
                         </span>
                       </div>
-                      <h3>{p.title}</h3>
+                      <h3 style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                        {p.title}
+                        {p.link && (
+                          <a href={p.link} target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.85rem', color: 'var(--accent-dark)', textDecoration: 'none', fontWeight: '500', fontFamily: 'var(--sans)' }}>
+                            Visit ↗
+                          </a>
+                        )}
+                      </h3>
                       <p>{p.desc}</p>
                       <div className="project-stack">
                         {p.stack.map(t => <span className="stack-tag" key={t}>{t}</span>)}
@@ -604,7 +620,7 @@
               <h2 className="section-title">Let's Connect</h2>
               <div className="divider"></div>
               <p>
-                I'm actively looking for opportunities in frontend development and
+                I'm actively looking for opportunities in MERN development and
                 full-stack roles. Whether you have a project, an internship, or just
                 want to chat about tech — feel free to reach out!
               </p>
